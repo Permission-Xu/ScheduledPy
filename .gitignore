@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 打包产物
+build/
+dist/
+*.spec
+
+# 本机数据：数据库、任务目录、日志都可能包含账号、密钥和业务代码，不上传
+*.sqlite3
+*.sqlite3.*
+jobs/*
+!jobs/.gitkeep
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
